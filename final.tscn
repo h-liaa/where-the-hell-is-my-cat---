@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bu0pno6wlutex"]
+
+[ext_resource type="Script" uid="uid://db77lwiqe6caq" path="res://final.gd" id="1_h0aww"]
+[ext_resource type="Texture2D" uid="uid://be16en18drc7" path="res://recursos/011cc025542c7304a243de9913b3e993.jpg" id="2_tvybu"]
+[ext_resource type="PackedScene" uid="uid://cjr3knxr1e8b7" path="res://jogador.tscn" id="3_qt6nr"]
+
+[node name="final" type="Node2D" unique_id=776563635]
+script = ExtResource("1_h0aww")
+
+[node name="fundoo" type="Sprite2D" parent="." unique_id=659689142]
+position = Vector2(647.125, 709.875)
+scale = Vector2(1.38975, 1.7222875)
+texture = ExtResource("2_tvybu")
+
+[node name="spike" parent="." unique_id=1545626123 instance=ExtResource("3_qt6nr")]
+position = Vector2(160, 792)

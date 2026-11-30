@@ -64,6 +64,6 @@ scale = Vector2(0.954, 0.972)
 texture = ExtResource("7_dlt31")
 
 [node name="pocao" parent="." unique_id=847963324 instance=ExtResource("2_s40kq")]
-position = Vector2(966, 556)
+position = Vector2(815, 657)
 
 [connection signal="body_entered" from="Porta" to="Porta" method="_on_body_entered"]

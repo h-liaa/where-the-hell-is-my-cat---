@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://5uvobonxdqv7"]
+
+[ext_resource type="Texture2D" uid="uid://chknmu6dd4t57" path="res://recursos/Design sem nome (4).png" id="1_d3dxs"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d5elq"]
+atlas = ExtResource("1_d3dxs")
+region = Rect2(0, 0, 184, 420)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wckcm"]
+atlas = ExtResource("1_d3dxs")
+region = Rect2(184, 0, 184, 420)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xgnpw"]
+atlas = ExtResource("1_d3dxs")
+region = Rect2(368, 0, 184, 420)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2behh"]
+atlas = ExtResource("1_d3dxs")
+region = Rect2(552, 0, 184, 420)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ugcfa"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d5elq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wckcm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xgnpw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2behh")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="monstro" type="Node2D" unique_id=1098216268]
+
+[node name="monstrinho" type="AnimatedSprite2D" parent="." unique_id=1636921807]
+position = Vector2(1, 0)
+scale = Vector2(0.80706525, 0.80238104)
+sprite_frames = SubResource("SpriteFrames_ugcfa")
+frame_progress = 0.09674151
+flip_h = true

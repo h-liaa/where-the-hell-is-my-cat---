@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dv8r1kwne1kk1" path="res://spike.gd" id="1_7k7bx"]
 [ext_resource type="Texture2D" uid="uid://blax71ngm30q" path="res://personagem/Design_sem_nome__2_-removebg-preview.png" id="1_8ryga"]
+[ext_resource type="Texture2D" uid="uid://sbpf0gisg0d4" path="res://recursos/Design sem nome (5).png" id="3_tggh8"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7k7bx"]
 atlas = ExtResource("1_8ryga")
@@ -18,6 +19,22 @@ region = Rect2(332, 0, 166, 375)
 [sub_resource type="AtlasTexture" id="AtlasTexture_13jd2"]
 atlas = ExtResource("1_8ryga")
 region = Rect2(498, 0, 166, 375)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p45v3"]
+atlas = ExtResource("3_tggh8")
+region = Rect2(0, 0, 184, 420)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x5qbj"]
+atlas = ExtResource("3_tggh8")
+region = Rect2(184, 0, 184, 420)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jv4b2"]
+atlas = ExtResource("3_tggh8")
+region = Rect2(368, 0, 184, 420)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3uixn"]
+atlas = ExtResource("3_tggh8")
+region = Rect2(552, 0, 184, 420)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ugcfa"]
 animations = [{
@@ -38,9 +55,21 @@ animations = [{
 "name": &"default",
 "speed": 5.0
 }, {
-"frames": [],
+"frames": [{
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_p45v3")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_x5qbj")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_jv4b2")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_3uixn")
+}],
 "loop": 1,
-"name": &"new_animation",
+"name": &"jump",
 "speed": 5.0
 }]
 
@@ -49,4 +78,4 @@ script = ExtResource("1_7k7bx")
 
 [node name="ela" type="AnimatedSprite2D" parent="." unique_id=677737245]
 sprite_frames = SubResource("SpriteFrames_ugcfa")
-animation = &"new_animation"
+animation = &"jump"
