@@ -3,14 +3,64 @@
 [ext_resource type="Script" uid="uid://db77lwiqe6caq" path="res://final.gd" id="1_h0aww"]
 [ext_resource type="Texture2D" uid="uid://be16en18drc7" path="res://recursos/011cc025542c7304a243de9913b3e993.jpg" id="2_tvybu"]
 [ext_resource type="PackedScene" uid="uid://cjr3knxr1e8b7" path="res://jogador.tscn" id="3_qt6nr"]
+[ext_resource type="PackedScene" uid="uid://bjurwjhugrsqs" path="res://menu_pausa.tscn" id="4_7678y"]
+[ext_resource type="Texture2D" uid="uid://dcuu2giv3nffv" path="res://recursos/Design sem nome (7).png" id="5_6gx7d"]
+[ext_resource type="Texture2D" uid="uid://2vhmuc6surgs" path="res://Design sem nome (10).png" id="6_bhfh8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ugcfa"]
+size = Vector2(94, 1101)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4w4y4"]
+size = Vector2(1964, 186)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ymqg7"]
+size = Vector2(151, 1007.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1gees"]
+size = Vector2(2055, 100)
 
 [node name="final" type="Node2D" unique_id=776563635]
 script = ExtResource("1_h0aww")
 
 [node name="fundoo" type="Sprite2D" parent="." unique_id=659689142]
-position = Vector2(647.125, 709.875)
-scale = Vector2(1.38975, 1.7222875)
+position = Vector2(906, 665)
+scale = Vector2(1.8623751, 1.9410379)
 texture = ExtResource("2_tvybu")
 
 [node name="spike" parent="." unique_id=1545626123 instance=ExtResource("3_qt6nr")]
 position = Vector2(160, 792)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=28198686]
+
+[node name="MenuPausa" parent="CanvasLayer" unique_id=716487499 instance=ExtResource("4_7678y")]
+process_mode = 3
+
+[node name="limites" type="StaticBody2D" parent="." unique_id=1630577276]
+
+[node name="esquerda" type="CollisionShape2D" parent="limites" unique_id=899642152]
+position = Vector2(-3, 606)
+shape = SubResource("RectangleShape2D_ugcfa")
+
+[node name="cima" type="CollisionShape2D" parent="limites" unique_id=2040457393]
+position = Vector2(926, 188)
+shape = SubResource("RectangleShape2D_4w4y4")
+
+[node name="direita" type="CollisionShape2D" parent="limites" unique_id=1833196574]
+position = Vector2(1888, 622)
+shape = SubResource("RectangleShape2D_ymqg7")
+
+[node name="baixo" type="CollisionShape2D" parent="limites" unique_id=1681411416]
+position = Vector2(942.5, 1083)
+shape = SubResource("RectangleShape2D_1gees")
+
+[node name="sparkle" type="Sprite2D" parent="." unique_id=129544928]
+position = Vector2(765, 879)
+scale = Vector2(0.20215493, 0.24358505)
+texture = ExtResource("5_6gx7d")
+flip_h = true
+
+[node name="bruxo" type="Sprite2D" parent="." unique_id=387837390]
+position = Vector2(904, 750.00006)
+scale = Vector2(0.9008152, 0.8261905)
+texture = ExtResource("6_bhfh8")
+flip_h = true

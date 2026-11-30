@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://5uvobonxdqv7"]
 
 [ext_resource type="Texture2D" uid="uid://chknmu6dd4t57" path="res://recursos/Design sem nome (4).png" id="1_d3dxs"]
+[ext_resource type="Script" uid="uid://bcjgxsm8xehrs" path="res://monstrinho.gd" id="2_d5elq"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_d5elq"]
 atlas = ExtResource("1_d3dxs")
@@ -46,3 +47,4 @@ scale = Vector2(0.80706525, 0.80238104)
 sprite_frames = SubResource("SpriteFrames_ugcfa")
 frame_progress = 0.09674151
 flip_h = true
+script = ExtResource("2_d5elq")

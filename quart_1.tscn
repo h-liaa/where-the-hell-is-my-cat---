@@ -47,11 +47,11 @@ position = Vector2(13, 11.000002)
 scale = Vector2(0.698, 0.714)
 texture = ExtResource("3_b2qsg")
 
-[node name="spike" parent="." unique_id=1545626123 instance=ExtResource("2_ol18p")]
-position = Vector2(160, 792)
-
 [node name="monstro" parent="." unique_id=1098216268 instance=ExtResource("6_8btrx")]
 position = Vector2(653, 865)
+
+[node name="spike" parent="." unique_id=1545626123 instance=ExtResource("2_ol18p")]
+position = Vector2(160, 792)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1839931253]
 
@@ -61,3 +61,4 @@ visible = false
 
 [connection signal="body_entered" from="porta volta" to="." method="_on_porta_volta_body_entered"]
 [connection signal="body_entered" from="porta volta" to="porta volta" method="_on_body_entered"]
+[connection signal="body_entered" from="portaavanca" to="portaavanca" method="_on_body_entered"]
