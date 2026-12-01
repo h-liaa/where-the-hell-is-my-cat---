@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://t6ukjejpow4o"]
+
+[ext_resource type="Script" uid="uid://ba56flp2jef4w" path="res://vitoria.gd" id="1_14ec6"]
+[ext_resource type="FontFile" uid="uid://pieybsrw00uo" path="res://recursos/SpookyMagic.ttf" id="2_invdk"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_boikj"]
+bg_color = Color(0.7562167, 0.34620672, 0.074180014, 0.7176471)
+
+[sub_resource type="FontVariation" id="FontVariation_g2kwo"]
+base_font = ExtResource("2_invdk")
+
+[node name="Vitoria" type="Control" unique_id=893812315]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_14ec6")
+
+[node name="Panel" type="Panel" parent="." unique_id=1486459621]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_boikj")
+
+[node name="Fim" type="Label" parent="." unique_id=128896755]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -241.0
+offset_top = -95.0
+offset_right = 218.0
+offset_bottom = 29.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = SubResource("FontVariation_g2kwo")
+theme_override_font_sizes/font_size = 48
+text = "VOCÊ ENCONTROU SPARKLE :D"
+
+[node name="Label" type="Label" parent="." unique_id=740835583]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -103.0
+offset_top = 85.5
+offset_right = 103.0
+offset_bottom = 108.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 23
+text = "Aperte espaço ou enter para reiniciar"

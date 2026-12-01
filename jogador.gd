@@ -2,7 +2,6 @@ extends CharacterBody2D
 
 const SPEED = 500.0
 var velocidade_pulo = -600
-var tem_item_especial: bool = false 
 
 func _physics_process(delta: float) -> void:
 	velocity = Vector2.ZERO
@@ -41,7 +40,7 @@ func _on_tras_body_entered(body: Node2D) -> void:
 
 
 func coletar_item_especial() -> void:
-	tem_item_especial = true
+	Global.tem_item_especial = true
 	print("Poção coletada! Agora você pode derrotar o monstro!")
 	
 	
@@ -50,11 +49,5 @@ func coletar_item_especial() -> void:
 		texto_ui.visible = true
 
 
-var vida: int = 3
-
-func perder_vida(quantidade: int):
-	vida -= quantidade
-	print("Vida atual: ", vida)
-	if vida <= 0:
-		print("Game Over")
-		
+func _on_sparkle_body_entered(body: Node2D) -> void:
+	get_tree().change_scene_to_file('res://vitoria.tscn')

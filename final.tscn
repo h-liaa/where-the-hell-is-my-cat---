@@ -19,6 +19,9 @@ size = Vector2(151, 1007.5)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1gees"]
 size = Vector2(2055, 100)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7ijlv"]
+size = Vector2(65, 88)
+
 [node name="final" type="Node2D" unique_id=776563635]
 script = ExtResource("1_h0aww")
 
@@ -34,6 +37,7 @@ position = Vector2(160, 792)
 
 [node name="MenuPausa" parent="CanvasLayer" unique_id=716487499 instance=ExtResource("4_7678y")]
 process_mode = 3
+visible = false
 
 [node name="limites" type="StaticBody2D" parent="." unique_id=1630577276]
 
@@ -42,7 +46,7 @@ position = Vector2(-3, 606)
 shape = SubResource("RectangleShape2D_ugcfa")
 
 [node name="cima" type="CollisionShape2D" parent="limites" unique_id=2040457393]
-position = Vector2(926, 188)
+position = Vector2(934, 476)
 shape = SubResource("RectangleShape2D_4w4y4")
 
 [node name="direita" type="CollisionShape2D" parent="limites" unique_id=1833196574]
@@ -50,17 +54,25 @@ position = Vector2(1888, 622)
 shape = SubResource("RectangleShape2D_ymqg7")
 
 [node name="baixo" type="CollisionShape2D" parent="limites" unique_id=1681411416]
-position = Vector2(942.5, 1083)
+position = Vector2(953, 990)
 shape = SubResource("RectangleShape2D_1gees")
-
-[node name="sparkle" type="Sprite2D" parent="." unique_id=129544928]
-position = Vector2(765, 879)
-scale = Vector2(0.20215493, 0.24358505)
-texture = ExtResource("5_6gx7d")
-flip_h = true
 
 [node name="bruxo" type="Sprite2D" parent="." unique_id=387837390]
 position = Vector2(904, 750.00006)
 scale = Vector2(0.9008152, 0.8261905)
 texture = ExtResource("6_bhfh8")
 flip_h = true
+
+[node name="sparkle" type="Area2D" parent="." unique_id=171770634]
+
+[node name="sparkle" type="Sprite2D" parent="sparkle" unique_id=129544928]
+position = Vector2(765, 879)
+scale = Vector2(0.20215493, 0.24358505)
+texture = ExtResource("5_6gx7d")
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="sparkle" unique_id=717065593]
+position = Vector2(772.5, 880)
+shape = SubResource("RectangleShape2D_7ijlv")
+
+[connection signal="body_entered" from="sparkle" to="spike" method="_on_sparkle_body_entered"]

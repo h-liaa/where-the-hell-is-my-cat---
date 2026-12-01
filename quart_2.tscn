@@ -51,6 +51,7 @@ shape = SubResource("RectangleShape2D_s40kq")
 
 [node name="MenuPausa" parent="CanvasLayer" unique_id=716487499 instance=ExtResource("5_s40kq")]
 process_mode = 3
+visible = false
 
 [node name="Porta" type="Area2D" parent="." unique_id=1995844758]
 collision_mask = 4

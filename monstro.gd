@@ -36,9 +36,7 @@ func _on_disparar():
 
 func _on_area_dano_body_entered(body: Node2D) -> void:
 	if body.is_in_group("jogador"):
-		print("Jogador detectado")
-		print("Estado da poção: ", body.tem_item_especial)
-		if body.tem_item_especial == true:
+		if Global.tem_item_especial:
 			print("Monstro detectado e derrotado")
 			queue_free()
 		else:
