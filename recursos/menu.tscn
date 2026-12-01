@@ -36,6 +36,7 @@ bg_color = Color(0.9275341, 0, 0.19295919, 1)
 bg_color = Color(0.90446687, 0.4254339, 0.49483585, 1)
 
 [node name="Menu" type="Control" unique_id=1670114944]
+process_mode = 3
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0

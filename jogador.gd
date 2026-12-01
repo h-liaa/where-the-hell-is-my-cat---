@@ -5,19 +5,18 @@ var velocidade_pulo = -600
 var tem_item_especial: bool = false 
 
 func _physics_process(delta: float) -> void:
-	velocity.x = 0
-	velocity.y = 0 
+	velocity = Vector2.ZERO
 
 	if Input.is_action_pressed('ui_left') or Input.is_key_pressed(KEY_A):
-		velocity.x = -1 * SPEED
+		velocity.x = -SPEED
+		
 	if Input.is_action_pressed('ui_right') or Input.is_key_pressed(KEY_D):
-		velocity.x = 1 * SPEED
-	
+		velocity.x = SPEED
 	
 	if Input.is_action_pressed('ui_up') or Input.is_key_pressed(KEY_W):
-		velocity.y = -1 * SPEED
+		velocity.y = -SPEED
 	if Input.is_action_pressed('ui_down') or Input.is_key_pressed(KEY_S):
-		velocity.y = 1 * SPEED
+		velocity.y = SPEED
 
 	if velocity != Vector2.ZERO:
 		$"Animação personagem".play("Andar") 
@@ -58,13 +57,4 @@ func perder_vida(quantidade: int):
 	print("Vida atual: ", vida)
 	if vida <= 0:
 		print("Game Over")
-		
-
-
-func _on_area_detecao_body_entered(body):
-	if body.is_in_group("monstro"):
-		
-		body.queue_free()
-		
-		velocity.y = -300
 		

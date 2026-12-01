@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cjr3knxr1e8b7"]
 
-[ext_resource type="Script" uid="uid://3ytqxr2dncaq" path="res://character_body_2d.gd" id="1_c2wt1"]
+[ext_resource type="Script" uid="uid://3ytqxr2dncaq" path="res://jogador.gd" id="1_c2wt1"]
 [ext_resource type="Texture2D" uid="uid://blax71ngm30q" path="res://personagem/Design_sem_nome__2_-removebg-preview.png" id="2_q2130"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_4obgb"]
@@ -38,7 +38,7 @@ animations = [{
 "duration": 0.8,
 "texture": SubResource("AtlasTexture_82vy7")
 }],
-"loop": 1,
+"loop": true,
 "name": &"Andar",
 "speed": 5.0
 }, {
@@ -46,7 +46,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_c2wt1")
 }],
-"loop": 1,
+"loop": true,
 "name": &"Parar",
 "speed": 5.0
 }]

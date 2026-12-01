@@ -36,8 +36,11 @@ func _on_disparar():
 
 func _on_area_dano_body_entered(body: Node2D) -> void:
 	if body.is_in_group("jogador"):
-		if "tem_item_especial" in body and body.tem_item_especial == true:
-			$monstro.queue_free()
-		
+		print("Jogador detectado")
+		print("Estado da poção: ", body.tem_item_especial)
+		if body.tem_item_especial == true:
+			print("Monstro detectado e derrotado")
+			queue_free()
 		else:
+			print("O jogador voltou à cena anterior")
 			get_tree().change_scene_to_file("res://terceira.tscn")
