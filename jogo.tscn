@@ -25,19 +25,21 @@ radius = 89.88882
 script = ExtResource("1_45nkh")
 
 [node name="Fundo" type="Sprite2D" parent="." unique_id=1186627806]
-position = Vector2(959.75, 431)
-scale = Vector2(2.6256793, 2.0821257)
+texture_filter = 1
+position = Vector2(905.75, 496.5)
+scale = Vector2(2.4789402, 1.7657003)
 texture = ExtResource("1_kxg5b")
 
 [node name="spike" parent="." unique_id=1545626123 instance=ExtResource("3_1ap6j")]
 z_index = 2
-position = Vector2(167, 558)
+position = Vector2(165, 588)
 
 [node name="Label" type="Label" parent="." unique_id=2083209380]
-offset_left = 138.0
-offset_top = 394.0
-offset_right = 458.0
-offset_bottom = 461.0
+texture_filter = 1
+offset_left = 134.0
+offset_top = 426.0
+offset_right = 454.0
+offset_bottom = 493.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8980392)
 theme_override_fonts/font = ExtResource("3_yq54j")
 theme_override_font_sizes/font_size = 51
@@ -52,7 +54,7 @@ shape = SubResource("CircleShape2D_bhasm")
 script = ExtResource("6_ysdx3")
 
 [node name="porta" type="Sprite2D" parent="tras/portafor" unique_id=646851538]
-position = Vector2(10, 22)
+position = Vector2(22, 49)
 scale = Vector2(0.6867673, 0.8105831)
 texture = ExtResource("6_45nkh")
 
@@ -66,7 +68,10 @@ offset_bottom = 40.0
 
 [node name="MenuPausa" parent="CanvasLayer2" unique_id=716487499 instance=ExtResource("8_ysdx3")]
 process_mode = 3
-visible = false
+offset_left = -9.0
+offset_top = 7.0
+offset_right = -9.0
+offset_bottom = 7.0
 
 [node name="LimiteJogo" type="StaticBody2D" parent="." unique_id=1383987899]
 

@@ -48,7 +48,7 @@ scale = Vector2(0.698, 0.714)
 texture = ExtResource("3_b2qsg")
 
 [node name="monstro" parent="." unique_id=1098216268 instance=ExtResource("6_8btrx")]
-position = Vector2(653, 865)
+position = Vector2(972, 862)
 
 [node name="spike" parent="." unique_id=1545626123 instance=ExtResource("2_ol18p")]
 position = Vector2(160, 792)

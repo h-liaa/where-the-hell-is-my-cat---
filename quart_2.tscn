@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://bjurwjhugrsqs" path="res://menu_pausa.tscn" id="5_s40kq"]
 [ext_resource type="Script" uid="uid://cn0s0t3sa3hvw" path="res://porta.gd" id="6_ngfba"]
 [ext_resource type="Texture2D" uid="uid://cd0y34xk5xth4" path="res://recursos/Buraco_do_Hobbit-removebg-preview.png" id="7_dlt31"]
+[ext_resource type="FontFile" uid="uid://cnyx80gjhmsu4" path="res://recursos/Milesdane Trial.otf" id="8_dlt31"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6l26l"]
 size = Vector2(1968.5, 66)
@@ -65,5 +66,15 @@ texture = ExtResource("7_dlt31")
 
 [node name="pocao" parent="." unique_id=847963324 instance=ExtResource("2_s40kq")]
 position = Vector2(815, 657)
+
+[node name="Label" type="Label" parent="pocao" unique_id=373704765]
+texture_filter = 1
+offset_left = -206.0
+offset_top = -63.0
+offset_right = 157.0
+offset_bottom = -2.0
+theme_override_fonts/font = ExtResource("8_dlt31")
+theme_override_font_sizes/font_size = 24
+text = "Pegue a poção para derrotar o inimigo!"
 
 [connection signal="body_entered" from="Porta" to="Porta" method="_on_body_entered"]

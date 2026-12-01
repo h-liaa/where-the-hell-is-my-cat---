@@ -1,30 +1,27 @@
 [gd_scene format=3 uid="uid://5uvobonxdqv7"]
 
-[ext_resource type="Texture2D" uid="uid://chknmu6dd4t57" path="res://recursos/Design sem nome (4).png" id="1_d3dxs"]
-[ext_resource type="Script" uid="uid://bcjgxsm8xehrs" path="res://monstrinho.gd" id="2_d5elq"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_d5elq"]
-atlas = ExtResource("1_d3dxs")
-region = Rect2(0, 0, 184, 420)
+[ext_resource type="Script" uid="uid://dvj4o6uwhcvep" path="res://monstro.gd" id="1_d5elq"]
+[ext_resource type="Texture2D" uid="uid://ch4kqx3rardlo" path="res://recursos/Design sem nome (6).png" id="2_d5elq"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wckcm"]
-atlas = ExtResource("1_d3dxs")
-region = Rect2(184, 0, 184, 420)
+atlas = ExtResource("2_d5elq")
+region = Rect2(0, 0, 184, 420)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xgnpw"]
-atlas = ExtResource("1_d3dxs")
-region = Rect2(368, 0, 184, 420)
+atlas = ExtResource("2_d5elq")
+region = Rect2(184, 0, 184, 420)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2behh"]
-atlas = ExtResource("1_d3dxs")
+atlas = ExtResource("2_d5elq")
+region = Rect2(368, 0, 184, 420)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dlit8"]
+atlas = ExtResource("2_d5elq")
 region = Rect2(552, 0, 184, 420)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ugcfa"]
 animations = [{
 "frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_d5elq")
-}, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_wckcm")
 }, {
@@ -33,18 +30,32 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_2behh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dlit8")
 }],
 "loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
 
-[node name="monstro" type="Node2D" unique_id=1098216268]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ugcfa"]
+size = Vector2(54, 107)
+
+[node name="monstro" type="CharacterBody2D" unique_id=1971088433 groups=["monstro"]]
+script = ExtResource("1_d5elq")
 
 [node name="monstrinho" type="AnimatedSprite2D" parent="." unique_id=1636921807]
 position = Vector2(1, 0)
 scale = Vector2(0.80706525, 0.80238104)
 sprite_frames = SubResource("SpriteFrames_ugcfa")
-frame_progress = 0.09674151
+frame = 2
+frame_progress = 0.15623505
 flip_h = true
-script = ExtResource("2_d5elq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1994154625]
+position = Vector2(1, -19)
+shape = SubResource("RectangleShape2D_ugcfa")
+
+[node name="TimerDisparo" type="Timer" parent="." unique_id=98982082]
+autostart = true

@@ -38,7 +38,7 @@ animations = [{
 "duration": 0.8,
 "texture": SubResource("AtlasTexture_82vy7")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Andar",
 "speed": 5.0
 }, {
@@ -46,7 +46,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_c2wt1")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Parar",
 "speed": 5.0
 }]
@@ -64,7 +64,7 @@ sprite_frames = SubResource("SpriteFrames_ugcfa")
 animation = &"Parar"
 
 [node name="Colisão personagem" type="CollisionShape2D" parent="." unique_id=109094004]
-position = Vector2(-5, 33)
+position = Vector2(-4, 40)
 shape = SubResource("RectangleShape2D_ugcfa")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1765193273]

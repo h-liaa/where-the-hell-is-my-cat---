@@ -41,7 +41,29 @@ func _on_tras_body_entered(body: Node2D) -> void:
 		body.queue_free() 
 
 
-
 func coletar_item_especial() -> void:
 	tem_item_especial = true
 	print("Poção coletada! Agora você pode derrotar o monstro!")
+	
+	
+	var texto_ui = get_node_or_null("../CanvasLayer/TextoColeta")
+	if texto_ui:
+		texto_ui.visible = true
+
+
+var vida: int = 3
+
+func perder_vida(quantidade: int):
+	vida -= quantidade
+	print("Vida atual: ", vida)
+	if vida <= 0:
+		print("Game Over")
+		
+
+
+func _on_area_detecao_body_entered(body):
+	if body.is_in_group("monstro"):
+		
+		body.queue_free()
+		
+		velocity.y = -300
