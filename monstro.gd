@@ -11,7 +11,7 @@ var jogador = null
 
 func _ready():
 	
-	jogador = get_tree().get_first_node_in_group("joador")
+	jogador = get_tree().get_first_node_in_group("jogador")
 	timer_disparo.timeout.connect(_on_disparar)
 
 func _physics_process(delta):
@@ -30,3 +30,14 @@ func _on_disparar():
 		projecil.global_position = posicao_tiro.global_position
 		
 		get_tree().current_scene.add_child(projecil)
+		
+
+
+
+func _on_area_dano_body_entered(body: Node2D) -> void:
+	if body.is_in_group("jogador"):
+		if "tem_item_especial" in body and body.tem_item_especial == true:
+			$monstro.queue_free()
+		
+		else:
+			get_tree().change_scene_to_file("res://terceira.tscn")

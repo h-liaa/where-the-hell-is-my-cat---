@@ -41,6 +41,7 @@ texture = ExtResource("2_d33je")
 
 [node name="Porta1" type="Area2D" parent="." unique_id=740215820]
 position = Vector2(24, 0)
+collision_mask = 4
 script = ExtResource("4_d33je")
 
 [node name="CorpoPorta1" type="CollisionShape2D" parent="Porta1" unique_id=783889242]
@@ -63,6 +64,7 @@ visible = false
 position = Vector2(292, 626)
 
 [node name="Portavolt" type="Area2D" parent="." unique_id=1106904127]
+collision_mask = 4
 script = ExtResource("8_ggcxq")
 
 [node name="ColisaoPortavolt" type="CollisionShape2D" parent="Portavolt" unique_id=396502172]
@@ -76,6 +78,7 @@ texture = ExtResource("3_a4mm7")
 
 [node name="Porta2" type="Area2D" parent="." unique_id=1908589869]
 position = Vector2(786, 277)
+collision_mask = 4
 script = ExtResource("5_a4mm7")
 
 [node name="CorpoPorta2" type="CollisionShape2D" parent="Porta2" unique_id=899078431]

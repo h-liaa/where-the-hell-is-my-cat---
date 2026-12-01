@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://be16en18drc7" path="res://recursos/011cc025542c7304a243de9913b3e993.jpg" id="2_tvybu"]
 [ext_resource type="PackedScene" uid="uid://cjr3knxr1e8b7" path="res://jogador.tscn" id="3_qt6nr"]
 [ext_resource type="PackedScene" uid="uid://bjurwjhugrsqs" path="res://menu_pausa.tscn" id="4_7678y"]
-[ext_resource type="Texture2D" uid="uid://dcuu2giv3nffv" path="res://recursos/Design sem nome (7).png" id="5_6gx7d"]
+[ext_resource type="Texture2D" uid="uid://b8dclq7jqhgjs" path="res://recursos/Design sem nome (8).png" id="5_6gx7d"]
 [ext_resource type="Texture2D" uid="uid://2vhmuc6surgs" path="res://Design sem nome (10).png" id="6_bhfh8"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ugcfa"]

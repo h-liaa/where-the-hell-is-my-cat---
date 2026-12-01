@@ -39,6 +39,7 @@ position = Vector2(323, 529)
 
 [node name="transicao" type="Area2D" parent="." unique_id=679947703]
 position = Vector2(1119, 470)
+collision_mask = 4
 script = ExtResource("4_cflgt")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="transicao" unique_id=1255818201]
@@ -79,6 +80,7 @@ visible = false
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1637668175]
 position = Vector2(31, 508)
+collision_mask = 4
 script = ExtResource("6_cflgt")
 
 [node name="antes" type="CollisionShape2D" parent="Area2D" unique_id=1242374859]

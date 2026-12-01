@@ -42,7 +42,12 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ugcfa"]
 size = Vector2(54, 107)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4w4y4"]
+size = Vector2(67, 122)
+
 [node name="monstro" type="CharacterBody2D" unique_id=1971088433 groups=["monstro"]]
+collision_layer = 2
+collision_mask = 5
 script = ExtResource("1_d5elq")
 
 [node name="monstrinho" type="AnimatedSprite2D" parent="." unique_id=1636921807]
@@ -53,9 +58,19 @@ frame = 2
 frame_progress = 0.15623505
 flip_h = true
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1994154625]
+[node name="ColisaoMonstro" type="CollisionShape2D" parent="." unique_id=1994154625]
 position = Vector2(1, -19)
 shape = SubResource("RectangleShape2D_ugcfa")
 
 [node name="TimerDisparo" type="Timer" parent="." unique_id=98982082]
 autostart = true
+
+[node name="AreaDano" type="Area2D" parent="." unique_id=281778919]
+collision_mask = 4
+
+[node name="ColisaoDano" type="CollisionShape2D" parent="AreaDano" unique_id=805329399]
+position = Vector2(2.5, -18)
+shape = SubResource("RectangleShape2D_4w4y4")
+debug_color = Color(0.8893698, 0.30044305, 0.3453639, 0.41960785)
+
+[connection signal="body_entered" from="AreaDano" to="." method="_on_area_dano_body_entered"]

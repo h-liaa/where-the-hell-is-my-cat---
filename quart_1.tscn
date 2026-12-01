@@ -24,6 +24,7 @@ scale = Vector2(1.1926606, 1.009009)
 texture = ExtResource("1_tw0xp")
 
 [node name="porta volta" type="Area2D" parent="." unique_id=1176045875]
+collision_mask = 4
 script = ExtResource("3_ampsi")
 
 [node name="colisao" type="CollisionShape2D" parent="porta volta" unique_id=1632628115]
@@ -36,6 +37,7 @@ scale = Vector2(0.677, 0.6989999)
 texture = ExtResource("3_b2qsg")
 
 [node name="portaavanca" type="Area2D" parent="." unique_id=1574359626]
+collision_mask = 4
 script = ExtResource("5_tm2f4")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="portaavanca" unique_id=830864990]

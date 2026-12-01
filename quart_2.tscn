@@ -53,6 +53,7 @@ shape = SubResource("RectangleShape2D_s40kq")
 process_mode = 3
 
 [node name="Porta" type="Area2D" parent="." unique_id=1995844758]
+collision_mask = 4
 script = ExtResource("6_ngfba")
 
 [node name="ColisaoPorta" type="CollisionShape2D" parent="Porta" unique_id=1394808887]
@@ -66,6 +67,7 @@ texture = ExtResource("7_dlt31")
 
 [node name="pocao" parent="." unique_id=847963324 instance=ExtResource("2_s40kq")]
 position = Vector2(815, 657)
+collision_mask = 4
 
 [node name="Label" type="Label" parent="pocao" unique_id=373704765]
 texture_filter = 1

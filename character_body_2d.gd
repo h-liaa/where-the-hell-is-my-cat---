@@ -67,3 +67,4 @@ func _on_area_detecao_body_entered(body):
 		body.queue_free()
 		
 		velocity.y = -300
+		
